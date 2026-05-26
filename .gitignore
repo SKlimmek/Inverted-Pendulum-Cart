@@ -1,0 +1,21 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+slprj/
+*.slxc
+codegen/
+mex_*
+*.mex*
+
+# Media exports
+media/*.mp4
+media/*.avi
+media/*.mov
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
